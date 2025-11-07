@@ -1,0 +1,156 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #f2f2f2;
+    margin: 0;
+    background: linear-gradient(135deg, #0f0f0f, #1a1a1a, #2a2a2a);
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+/* --- TOPO --- */
+header {
+    position: relative;
+    min-height: 200px;
+    padding: 2rem 1rem;
+    background: url('photo-1585747860715-2ba37e788b70.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+    border-bottom: 2px solid rgba(255,255,255,0.1);
+}
+
+header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    z-index: 1;
+}
+
+header .overlay {
+    position: relative;
+    z-index: 2;
+    color: white;
+}
+
+/* --- CONTEÚDO PRINCIPAL --- */
+.container {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    padding: 2rem;
+    gap: 2rem;
+}
+
+/* PAINÉIS */
+.agendamento, .servicos {
+    background: rgba(255, 255, 255, 0.1);
+    flex: 1;
+    min-width: 300px;
+    max-width: 350px;
+    padding: 1.5rem;
+    border-radius: 12px;
+    backdrop-filter: blur(6px);
+}
+
+/* --- IMAGEM CENTRAL --- */
+.imagem-central {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    min-width: 250px;
+    max-width: 400px;
+}
+
+.imagem-central img {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 10px;
+    opacity: 0.85;
+    transition: 0.3s ease;
+}
+
+.imagem-central img:hover {
+    opacity: 1;
+    transform: scale(1.05);
+}
+
+/* --- FORMULÁRIO --- */
+.agendamento form {
+    display: flex;
+    flex-direction: column;
+}
+
+.agendamento label {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.agendamento input,
+.agendamento select {
+    padding: 8px;
+    margin-top: 5px;
+    border: none;
+    border-radius: 5px;
+}
+
+.agendamento button {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #e0b973;
+    color: #111;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.agendamento button:hover {
+    background-color: #ffce54;
+}
+
+/* --- SERVIÇOS --- */
+.lista-cortes {
+    list-style: none;
+    padding: 0;
+}
+
+.lista-cortes li {
+    background: rgba(255, 255, 255, 0.08);
+    margin-bottom: 0.6rem;
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.valor-fixo {
+    text-align: center;
+    margin-top: 1.5rem;
+    background: linear-gradient(145deg, #222, #111);
+    border-radius: 10px;
+    padding: 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.valor-fixo h3 {
+    color: #e0b973;
+}
+
+.valor-fixo p {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #fff;
+}
+
+/* --- RODAPÉ --- */
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    font-size: 0.9rem;
+    color: #ccc;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}

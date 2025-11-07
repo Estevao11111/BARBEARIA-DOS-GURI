@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbearia dos Guri</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <!-- Aqui é o fundo do topo, você pode trocar a imagem no CSS -->
+        <div class="overlay">
+            <h1>Barbearia dos Guri</h1>
+            <p>Vem Gurizada!</p>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <!-- PAINEL DE AGENDAMENTO (ESQUERDA) -->
+            <section class="agendamento">
+                <h2>Agendamento</h2>
+                <form id="formAgendamento">
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+
+                    <label for="profissional">Profissional:</label>
+                    <select id="profissional" name="profissional" required>
+                        <option value="">Selecione...</option>
+                        <option value="Estevão">Estevão</option>
+                        <option value="Henrique">Henrique</option>
+                        <option value="Kaik">Kaik</option>
+                    </select>
+
+                    <label for="servico">Serviço:</label>
+                    <select id="servico" name="servico" required>
+                        <option value="">Selecione...</option>
+                        <option value="Cabelo">Cabelo</option>
+                        <option value="Barba">Barba</option>
+                    </select>
+
+                    <label for="data">Data:</label>
+                    <input type="date" id="data" name="data" required>
+
+                    <label for="hora">Horário:</label>
+                    <input type="time" id="hora" name="hora" required>
+
+                    <button type="submit">Agendar</button>
+                </form>
+                <p id="mensagem"></p>
+            </section>
+
+            <!-- IMAGEM CENTRAL -->
+            <div class="imagem-central">
+                <img src="premium_photo-1661380558859-40df8dd91dfd.jpg" alt="Decoração da barbearia">
+            </div>
+
+            <!-- SERVIÇOS E VALORES (DIREITA) -->
+            <section class="servicos">
+                <h2>Serviços e Valores</h2>
+                <ul class="lista-cortes">
+                    <li>Cabelo</li>
+                    <li>Barba</li>
+                </ul>
+                <div class="valor-fixo">
+                    <h3>Valor</h3>
+                    <p>R$ 50,00</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2025 Barbearia dos Guri | Todos os direitos reservados</p>
+        <p class="data">Data de criação: 20/10/2025</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
